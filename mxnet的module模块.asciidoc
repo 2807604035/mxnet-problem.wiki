@@ -13,5 +13,11 @@ Module: Module is a basic module that rap a symbol
 SequentialModel:A SequentialModel is a container module that can chain multiple modles
 BucketingModle: This module helps to deal efficiently with vary-length inputs
 numpy.ravel 返回一个连续扁平的数组
+Group Multiple Symbols将多个symbols组合到一起,例如可以将softmax和线性回归层进行联合
+['softmax_output', 'regression_output']
+symbol和NDarray相比，一个重要的区别是我们首先声明计算然后将计算绑定到要运行的数据。
+module的eval方法联合了bind方法和forward方法
+
+
 
 
