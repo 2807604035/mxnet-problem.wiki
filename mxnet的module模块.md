@@ -8,7 +8,7 @@ model模块：
 
 bind : Prepares environment for the computation by allocating memory.
 
-# allocate memory given the input data and label shapes
+allocate memory given the input data and label shapes
 
 metric.create:Creates evaluation metric from input metric name. 根据输入度量的名字来创建度量标准
 
